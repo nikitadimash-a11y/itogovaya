@@ -1,0 +1,10 @@
+{
+  "name": "freshcart",
+  "version": "1.0.0",
+  "description": "Учебный прототип интернет-магазина FreshCart для итоговой практической работы по CI/CD и тестированию",
+  "private": true,
+  "scripts": {
+    "lint": "node --check app.js && node --check tests/cart.test.js",
+    "test": "node --test tests/"
+  }
+}
